@@ -1,0 +1,12 @@
+# Research downloads, screenshots and local tool logs
+/research/
+/Saved/
+
+# Local dependencies and machine-specific files
+node_modules/
+.env
+.env.*
+!.env.example
+Thumbs.db
+.DS_Store
+*.log
